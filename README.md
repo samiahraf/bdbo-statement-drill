@@ -1,5 +1,7 @@
 # BdBO Statement Drill
 
+Live at [samiahrafnirob.com/bdbo](https://samiahrafnirob.com/bdbo/).
+
 I made this to practise for the Bangladesh Biology Olympiad (BdBO) in the
 format the exam actually uses. It is aimed at Secondary students
 (Class 9–10 / SSC). Each item gives you a stem and four statements, and
