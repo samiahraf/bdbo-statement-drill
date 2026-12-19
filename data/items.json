@@ -1,0 +1,1013 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "bdbo-001",
+   "chapter": "Cell structure",
+   "stem": "About mitochondria in a typical animal cell:",
+   "statements": [
+    {
+     "text": "Mitochondria are where most ATP is made during aerobic respiration.",
+     "answer": true,
+     "explanation": "Aerobic respiration's main ATP-producing stages happen in mitochondria."
+    },
+    {
+     "text": "Mitochondria contain their own small circular DNA.",
+     "answer": true,
+     "explanation": "Mitochondria have their own DNA, separate from the nucleus."
+    },
+    {
+     "text": "Mitochondria are found in both animal and plant cells.",
+     "answer": true,
+     "explanation": "Animal and plant cells both have mitochondria."
+    },
+    {
+     "text": "A cell that needs lots of energy usually has many mitochondria.",
+     "answer": true,
+     "explanation": "Energy-demanding cells, like muscle cells, are packed with mitochondria."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-002",
+   "chapter": "Cell structure",
+   "stem": "About the cell membrane:",
+   "statements": [
+    {
+     "text": "It controls what enters and leaves the cell.",
+     "answer": true,
+     "explanation": "The membrane is selectively permeable."
+    },
+    {
+     "text": "It is made mainly of cellulose.",
+     "answer": false,
+     "explanation": "The membrane is a phospholipid bilayer; cellulose is in plant cell walls."
+    },
+    {
+     "text": "It is fully permeable to every substance.",
+     "answer": false,
+     "explanation": "It lets some substances through and blocks others."
+    },
+    {
+     "text": "Plant cells have a cell wall instead of a cell membrane.",
+     "answer": false,
+     "explanation": "Plant cells have both: the wall sits outside the membrane."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-003",
+   "chapter": "Cell structure",
+   "stem": "About ribosomes:",
+   "statements": [
+    {
+     "text": "Ribosomes are surrounded by a double membrane.",
+     "answer": false,
+     "explanation": "Ribosomes have no membrane around them."
+    },
+    {
+     "text": "Ribosomes are the site of protein synthesis.",
+     "answer": true,
+     "explanation": "Amino acids are joined into proteins at ribosomes."
+    },
+    {
+     "text": "Some ribosomes sit on the rough endoplasmic reticulum.",
+     "answer": true,
+     "explanation": "That is what makes that ER 'rough'."
+    },
+    {
+     "text": "Ribosomes store the cell's genetic information.",
+     "answer": false,
+     "explanation": "DNA in the nucleus (and mitochondria) stores genetic information."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-004",
+   "chapter": "Cell structure",
+   "stem": "A red blood cell in a concentrated salt solution will:",
+   "statements": [
+    {
+     "text": "Lose water by osmosis.",
+     "answer": true,
+     "explanation": "Water moves from higher to lower water potential, out of the cell."
+    },
+    {
+     "text": "Gain water and burst.",
+     "answer": false,
+     "explanation": "That happens in a dilute solution, not a concentrated one."
+    },
+    {
+     "text": "Keep exactly the same volume.",
+     "answer": false,
+     "explanation": "Osmosis changes its volume until potentials balance."
+    },
+    {
+     "text": "Shrink and become crenated.",
+     "answer": true,
+     "explanation": "Losing water makes the cell shrink with a wrinkled surface."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-005",
+   "chapter": "Cell structure",
+   "stem": "About enzymes:",
+   "statements": [
+    {
+     "text": "Heating an enzyme far above its optimum makes it work faster and faster.",
+     "answer": false,
+     "explanation": "Too much heat denatures the enzyme: the active site changes shape and the substrate no longer fits."
+    },
+    {
+     "text": "Enzymes are biological catalysts.",
+     "answer": true,
+     "explanation": "They speed up reactions without being used up."
+    },
+    {
+     "text": "Each enzyme usually works on one specific substrate.",
+     "answer": true,
+     "explanation": "The active site shape fits a specific substrate."
+    },
+    {
+     "text": "Enzymes are used up at the end of the reaction.",
+     "answer": false,
+     "explanation": "A catalyst is unchanged and can be reused."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-006",
+   "chapter": "Cell structure",
+   "stem": "About diffusion:",
+   "statements": [
+    {
+     "text": "Diffusion is movement from high to low concentration.",
+     "answer": true,
+     "explanation": "Particles spread down their concentration gradient."
+    },
+    {
+     "text": "Diffusion needs energy from respiration.",
+     "answer": false,
+     "explanation": "Diffusion is passive; it needs no ATP."
+    },
+    {
+     "text": "Diffusion stops completely once concentrations are equal.",
+     "answer": false,
+     "explanation": "Particles still move, but net movement is zero."
+    },
+    {
+     "text": "A larger surface area speeds up diffusion.",
+     "answer": true,
+     "explanation": "More area means more particles can cross at once."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-007",
+   "chapter": "Photosynthesis and respiration",
+   "stem": "About photosynthesis:",
+   "statements": [
+    {
+     "text": "It happens in the nucleus.",
+     "answer": false,
+     "explanation": "Photosynthesis happens in chloroplasts, where chlorophyll absorbs light."
+    },
+    {
+     "text": "It takes in carbon dioxide and releases oxygen.",
+     "answer": true,
+     "explanation": "CO2 + water -> glucose + oxygen, using light energy."
+    },
+    {
+     "text": "It only happens in green leaves, never in stems.",
+     "answer": false,
+     "explanation": "Any green part with chloroplasts can photosynthesise."
+    },
+    {
+     "text": "Light energy is stored as heat in glucose.",
+     "answer": false,
+     "explanation": "Light energy is stored as chemical energy in glucose."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-008",
+   "chapter": "Photosynthesis and respiration",
+   "stem": "A plant in bright light with plenty of water stops photosynthesising faster when CO2 is low because:",
+   "statements": [
+    {
+     "text": "Adding more light alone will fix the problem.",
+     "answer": false,
+     "explanation": "If CO2 limits the rate, extra light does not help."
+    },
+    {
+     "text": "The plant has run out of chlorophyll.",
+     "answer": false,
+     "explanation": "Low CO2 does not remove chlorophyll."
+    },
+    {
+     "text": "Carbon dioxide is a raw material for photosynthesis.",
+     "answer": true,
+     "explanation": "Without CO2, glucose cannot be made."
+    },
+    {
+     "text": "CO2 is a limiting factor in that situation.",
+     "answer": true,
+     "explanation": "The factor in shortest supply limits the rate."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-009",
+   "chapter": "Photosynthesis and respiration",
+   "stem": "About aerobic respiration:",
+   "statements": [
+    {
+     "text": "It releases energy from glucose using oxygen.",
+     "answer": true,
+     "explanation": "Glucose + oxygen -> CO2 + water + energy."
+    },
+    {
+     "text": "It happens only in animal cells, never in plants.",
+     "answer": false,
+     "explanation": "All living cells respire, day and night, including plant cells."
+    },
+    {
+     "text": "It produces more ATP per glucose than anaerobic respiration.",
+     "answer": true,
+     "explanation": "Complete breakdown of glucose releases far more energy."
+    },
+    {
+     "text": "Plants respire only at night.",
+     "answer": false,
+     "explanation": "Plants respire all the time; photosynthesis can mask it in daylight."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-010",
+   "chapter": "Photosynthesis and respiration",
+   "stem": "In yeast, anaerobic respiration:",
+   "statements": [
+    {
+     "text": "Needs oxygen to happen.",
+     "answer": false,
+     "explanation": "Anaerobic means without oxygen."
+    },
+    {
+     "text": "Produces ethanol and carbon dioxide.",
+     "answer": true,
+     "explanation": "Yeast fermentation makes ethanol + CO2 + a little energy."
+    },
+    {
+     "text": "Releases more energy than aerobic respiration.",
+     "answer": false,
+     "explanation": "Glucose is only partly broken down, so less energy is released."
+    },
+    {
+     "text": "Is used in bread making because CO2 makes dough rise.",
+     "answer": true,
+     "explanation": "CO2 bubbles expand the dough."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-011",
+   "chapter": "Photosynthesis and respiration",
+   "stem": "A leaf kept in darkness for 24 hours, then tested with iodine after boiling in ethanol:",
+   "statements": [
+    {
+     "text": "The dark period removes starch from the leaf (destarching).",
+     "answer": true,
+     "explanation": "Respiration uses up stored starch in the dark."
+    },
+    {
+     "text": "Ethanol removes the green chlorophyll colour.",
+     "answer": true,
+     "explanation": "That makes the iodine colour change visible."
+    },
+    {
+     "text": "Iodine turns blue-black if starch is present.",
+     "answer": true,
+     "explanation": "Blue-black is the positive starch test."
+    },
+    {
+     "text": "Boiling in ethanol is done over a direct flame for safety.",
+     "answer": false,
+     "explanation": "Ethanol is flammable; a water bath is used."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-012",
+   "chapter": "Photosynthesis and respiration",
+   "stem": "About transpiration:",
+   "statements": [
+    {
+     "text": "Wind usually decreases the transpiration rate.",
+     "answer": false,
+     "explanation": "Wind removes humid air from around the leaf, so transpiration usually increases."
+    },
+    {
+     "text": "Guard cells are dead and cannot change shape.",
+     "answer": false,
+     "explanation": "Guard cells are living; they swell or shrink to open or close the pore."
+    },
+    {
+     "text": "Transpiration stops completely at night in every plant.",
+     "answer": false,
+     "explanation": "Stomata mostly close, but some water loss can continue."
+    },
+    {
+     "text": "It is the loss of water vapour from leaves, mainly through stomata.",
+     "answer": true,
+     "explanation": "Water evaporates from leaf cells and diffuses out."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-013",
+   "chapter": "Human body",
+   "stem": "About the human heart:",
+   "statements": [
+    {
+     "text": "The left ventricle wall is thicker than the right ventricle wall.",
+     "answer": true,
+     "explanation": "It pumps blood around the whole body at higher pressure."
+    },
+    {
+     "text": "Valves stop blood flowing backwards.",
+     "answer": true,
+     "explanation": "Valves close when pressure tries to push blood back."
+    },
+    {
+     "text": "The heart's own muscle gets blood from coronary arteries.",
+     "answer": true,
+     "explanation": "Coronary arteries supply the heart muscle itself."
+    },
+    {
+     "text": "Oxygenated blood enters the left atrium from the lungs.",
+     "answer": true,
+     "explanation": "Blood picks up oxygen in the lungs and returns to the left atrium."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-014",
+   "chapter": "Human body",
+   "stem": "About red blood cells:",
+   "statements": [
+    {
+     "text": "They contain haemoglobin, which carries oxygen.",
+     "answer": true,
+     "explanation": "Haemoglobin binds oxygen in the lungs."
+    },
+    {
+     "text": "Mature human red blood cells have no nucleus.",
+     "answer": true,
+     "explanation": "No nucleus leaves more room for haemoglobin."
+    },
+    {
+     "text": "Their biconcave shape gives a large surface area.",
+     "answer": true,
+     "explanation": "The disc shape helps oxygen diffuse in and out quickly."
+    },
+    {
+     "text": "They are made in the liver throughout adult life.",
+     "answer": false,
+     "explanation": "They are made in bone marrow."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-015",
+   "chapter": "Human body",
+   "stem": "About digestion:",
+   "statements": [
+    {
+     "text": "Amylase breaks starch down into maltose.",
+     "answer": true,
+     "explanation": "Amylase acts on starch in the mouth and small intestine."
+    },
+    {
+     "text": "Bile is an enzyme that digests fat.",
+     "answer": false,
+     "explanation": "Bile emulsifies fat; lipase is the enzyme that digests it."
+    },
+    {
+     "text": "Most absorption of digested food happens in the stomach.",
+     "answer": false,
+     "explanation": "It happens mainly in the small intestine."
+    },
+    {
+     "text": "Villi increase the surface area for absorption.",
+     "answer": true,
+     "explanation": "Millions of villi line the small intestine."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-016",
+   "chapter": "Human body",
+   "stem": "About breathing:",
+   "statements": [
+    {
+     "text": "We breathe out only carbon dioxide and no oxygen.",
+     "answer": false,
+     "explanation": "Exhaled air still contains about 16% oxygen."
+    },
+    {
+     "text": "The diaphragm contracts and flattens when we breathe in.",
+     "answer": true,
+     "explanation": "That increases chest volume and lowers pressure."
+    },
+    {
+     "text": "Air moves into the lungs because pressure inside falls.",
+     "answer": true,
+     "explanation": "Air flows from higher outside pressure to lower inside."
+    },
+    {
+     "text": "Alveoli have thin walls for fast gas exchange.",
+     "answer": true,
+     "explanation": "A short diffusion distance speeds exchange."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-017",
+   "chapter": "Human body",
+   "stem": "About the nervous system:",
+   "statements": [
+    {
+     "text": "A reflex arc usually passes through the spinal cord.",
+     "answer": true,
+     "explanation": "Many reflexes are coordinated in the spinal cord."
+    },
+    {
+     "text": "Sensory neurones carry impulses away from the CNS to muscles.",
+     "answer": false,
+     "explanation": "Sensory neurones carry impulses towards the CNS; motor neurones carry them to muscles."
+    },
+    {
+     "text": "Synapses pass impulses as electric current through a continuous wire.",
+     "answer": false,
+     "explanation": "Synapses pass impulses using chemical transmitters across a small gap."
+    },
+    {
+     "text": "Reflex actions are slow because they involve conscious thought.",
+     "answer": false,
+     "explanation": "Reflexes are fast precisely because they bypass conscious thought."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-018",
+   "chapter": "Human body",
+   "stem": "About blood glucose control:",
+   "statements": [
+    {
+     "text": "Type 1 diabetes is caused by cells ignoring insulin.",
+     "answer": false,
+     "explanation": "In type 1 the pancreas makes little or no insulin; ignoring insulin is type 2."
+    },
+    {
+     "text": "Insulin lowers blood glucose concentration.",
+     "answer": true,
+     "explanation": "Insulin makes cells take up glucose and the liver store glycogen."
+    },
+    {
+     "text": "Insulin is made in the pancreas.",
+     "answer": true,
+     "explanation": "Beta cells in the pancreas release insulin."
+    },
+    {
+     "text": "Glucagon raises blood glucose concentration.",
+     "answer": true,
+     "explanation": "Glucagon makes the liver break glycogen back to glucose."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-019",
+   "chapter": "Genetics",
+   "stem": "About DNA:",
+   "statements": [
+    {
+     "text": "DNA is a double helix of two strands.",
+     "answer": true,
+     "explanation": "Two strands twist around each other."
+    },
+    {
+     "text": "In DNA, A pairs with C and T pairs with G.",
+     "answer": false,
+     "explanation": "The complementary pairs are A with T and C with G."
+    },
+    {
+     "text": "A gene is a length of DNA coding for a protein.",
+     "answer": true,
+     "explanation": "Genes code for specific proteins."
+    },
+    {
+     "text": "All cells in a person have completely different DNA.",
+     "answer": false,
+     "explanation": "Body cells carry essentially the same DNA; they use different genes."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-020",
+   "chapter": "Genetics",
+   "stem": "A cross between two heterozygous parents (Aa x Aa), where A is dominant:",
+   "statements": [
+    {
+     "text": "Every offspring is heterozygous.",
+     "answer": false,
+     "explanation": "Only about half are Aa."
+    },
+    {
+     "text": "About 3/4 of offspring show the dominant trait.",
+     "answer": true,
+     "explanation": "Genotypes AA, Aa, Aa show it; only aa does not."
+    },
+    {
+     "text": "The ratio is guaranteed exactly in any four children.",
+     "answer": false,
+     "explanation": "It is a probability for each child, not a guarantee."
+    },
+    {
+     "text": "About 1/4 of offspring are aa.",
+     "answer": true,
+     "explanation": "One of the four equally likely combinations is aa."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-021",
+   "chapter": "Genetics",
+   "stem": "About mutations:",
+   "statements": [
+    {
+     "text": "A mutation is a change in the DNA base sequence.",
+     "answer": true,
+     "explanation": "Bases can be substituted, added or deleted."
+    },
+    {
+     "text": "Every mutation changes the protein made.",
+     "answer": false,
+     "explanation": "Some changes still code for the same amino acid."
+    },
+    {
+     "text": "Mutations can be caused by ionising radiation.",
+     "answer": true,
+     "explanation": "Radiation and some chemicals increase mutation rate."
+    },
+    {
+     "text": "Mutations are always harmful.",
+     "answer": false,
+     "explanation": "Some are neutral and a few are beneficial."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-022",
+   "chapter": "Genetics",
+   "stem": "About mitosis:",
+   "statements": [
+    {
+     "text": "Mitosis is used only for making gametes.",
+     "answer": false,
+     "explanation": "Mitosis is for growth and repair; meiosis makes gametes."
+    },
+    {
+     "text": "Mitosis produces two genetically identical daughter cells.",
+     "answer": true,
+     "explanation": "Chromosomes are copied then shared equally."
+    },
+    {
+     "text": "Mitosis halves the chromosome number.",
+     "answer": false,
+     "explanation": "Meiosis halves it; mitosis keeps it the same."
+    },
+    {
+     "text": "DNA is copied after the cell has finished dividing.",
+     "answer": false,
+     "explanation": "DNA is copied before division, so each new cell gets a full set."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-023",
+   "chapter": "Genetics",
+   "stem": "About meiosis and gametes:",
+   "statements": [
+    {
+     "text": "Meiosis produces gametes with half the chromosome number.",
+     "answer": true,
+     "explanation": "Fertilisation then restores the full number."
+    },
+    {
+     "text": "Human sperm and egg cells each have 23 chromosomes.",
+     "answer": true,
+     "explanation": "Half of 46 is 23."
+    },
+    {
+     "text": "Meiosis produces genetically identical gametes.",
+     "answer": false,
+     "explanation": "Crossing over and independent assortment make gametes varied."
+    },
+    {
+     "text": "Fertilisation joins a sperm and egg nucleus.",
+     "answer": true,
+     "explanation": "Their chromosomes combine in the zygote."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-024",
+   "chapter": "Genetics",
+   "stem": "About selective breeding:",
+   "statements": [
+    {
+     "text": "Humans choose parents with desired traits.",
+     "answer": true,
+     "explanation": "Offspring with the trait are bred again over generations."
+    },
+    {
+     "text": "It increases genetic variation in the population.",
+     "answer": false,
+     "explanation": "Selecting few parents usually reduces variation."
+    },
+    {
+     "text": "It can increase milk yield in cattle.",
+     "answer": true,
+     "explanation": "High-yield cows are selected as parents."
+    },
+    {
+     "text": "Inbreeding can make harmful recessive alleles more likely to show.",
+     "answer": true,
+     "explanation": "Related parents are more likely to share recessive alleles."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-025",
+   "chapter": "Ecology",
+   "stem": "About food chains:",
+   "statements": [
+    {
+     "text": "Producers make their own food by photosynthesis.",
+     "answer": true,
+     "explanation": "Green plants are the producers in most food chains."
+    },
+    {
+     "text": "Arrows in a food chain show the direction of energy flow.",
+     "answer": true,
+     "explanation": "Arrow points from food to the eater."
+    },
+    {
+     "text": "Herbivores are primary consumers.",
+     "answer": true,
+     "explanation": "They eat producers directly."
+    },
+    {
+     "text": "Energy is lost at each trophic level, for example as heat.",
+     "answer": true,
+     "explanation": "Only part of the energy passes to the next level; the rest is lost as heat and in waste."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-026",
+   "chapter": "Ecology",
+   "stem": "About the carbon cycle:",
+   "statements": [
+    {
+     "text": "Respiration removes carbon dioxide from the air.",
+     "answer": false,
+     "explanation": "Respiration returns CO2 to the air; photosynthesis removes it."
+    },
+    {
+     "text": "Photosynthesis removes CO2 from the air.",
+     "answer": true,
+     "explanation": "Plants fix carbon into glucose."
+    },
+    {
+     "text": "Burning fossil fuels removes CO2 from the atmosphere.",
+     "answer": false,
+     "explanation": "Burning coal, oil and gas adds CO2 to the atmosphere."
+    },
+    {
+     "text": "Decomposers play no part in the carbon cycle.",
+     "answer": false,
+     "explanation": "Decomposers respire and release CO2 as they break down dead matter."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-027",
+   "chapter": "Ecology",
+   "stem": "A population of rabbits grows very fast, then crashes. Likely reasons include:",
+   "statements": [
+    {
+     "text": "Food running short as numbers rise.",
+     "answer": true,
+     "explanation": "More rabbits compete for the same food."
+    },
+    {
+     "text": "Competition disappearing as numbers rise.",
+     "answer": false,
+     "explanation": "Competition increases, not disappears."
+    },
+    {
+     "text": "Disease spreading more easily at high density.",
+     "answer": true,
+     "explanation": "Crowding helps pathogens spread."
+    },
+    {
+     "text": "Predators finding prey more easily.",
+     "answer": true,
+     "explanation": "More prey supports and attracts more predators."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-028",
+   "chapter": "Ecology",
+   "stem": "About adaptations of a cactus to a dry habitat:",
+   "statements": [
+    {
+     "text": "Large thin leaves help it lose water faster.",
+     "answer": false,
+     "explanation": "That would be a disadvantage in a desert."
+    },
+    {
+     "text": "Thick waxy skin reduces water loss.",
+     "answer": true,
+     "explanation": "Wax is waterproof and cuts evaporation."
+    },
+    {
+     "text": "Spines instead of leaves reduce surface area.",
+     "answer": true,
+     "explanation": "Less surface means less transpiration; spines also deter animals."
+    },
+    {
+     "text": "Shallow, wide roots collect rain quickly.",
+     "answer": true,
+     "explanation": "They catch brief rain over a wide area."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-029",
+   "chapter": "Ecology",
+   "stem": "About eutrophication in a pond after fertiliser washes in:",
+   "statements": [
+    {
+     "text": "Algae grow more slowly when extra nitrates wash in.",
+     "answer": false,
+     "explanation": "Extra nitrates fuel fast algal growth: an algal bloom."
+    },
+    {
+     "text": "Algae block light from plants below.",
+     "answer": true,
+     "explanation": "Surface algae shade deeper plants, which die."
+    },
+    {
+     "text": "Bacteria use up oxygen breaking down dead matter.",
+     "answer": true,
+     "explanation": "Decomposition raises oxygen demand."
+    },
+    {
+     "text": "Oxygen levels rise and fish thrive.",
+     "answer": false,
+     "explanation": "Oxygen falls, and fish can suffocate."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-030",
+   "chapter": "Ecology",
+   "stem": "About sampling with quadrats:",
+   "statements": [
+    {
+     "text": "Quadrats should be placed randomly to avoid bias.",
+     "answer": true,
+     "explanation": "Random placement gives a fair sample."
+    },
+    {
+     "text": "Percentage cover estimates how much area a species covers.",
+     "answer": true,
+     "explanation": "Useful when counting individuals is hard, e.g. grass."
+    },
+    {
+     "text": "One quadrat is enough for a reliable estimate.",
+     "answer": false,
+     "explanation": "Many quadrats are needed for reliability."
+    },
+    {
+     "text": "A larger sample usually gives a more reliable mean.",
+     "answer": true,
+     "explanation": "More data reduces the effect of chance variation."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-031",
+   "chapter": "Microbes and health",
+   "stem": "About bacteria and viruses:",
+   "statements": [
+    {
+     "text": "Bacteria are living cells that can reproduce on their own.",
+     "answer": true,
+     "explanation": "They divide by binary fission."
+    },
+    {
+     "text": "Viruses reproduce only inside host cells.",
+     "answer": true,
+     "explanation": "Viruses hijack host cells to make copies."
+    },
+    {
+     "text": "Antibiotics work on bacteria, not on viruses.",
+     "answer": true,
+     "explanation": "Antibiotics target bacterial cells; they do not kill viruses."
+    },
+    {
+     "text": "Some bacteria are useful, e.g. in yoghurt making.",
+     "answer": true,
+     "explanation": "Lactobacillus ferments milk into yoghurt."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-032",
+   "chapter": "Microbes and health",
+   "stem": "About vaccination:",
+   "statements": [
+    {
+     "text": "A vaccine usually contains a dead, weakened or part of a pathogen.",
+     "answer": true,
+     "explanation": "It trains the immune system without causing the disease."
+    },
+    {
+     "text": "Vaccination destroys memory cells so the next response is slower.",
+     "answer": false,
+     "explanation": "Vaccination makes memory cells, so the later response is faster."
+    },
+    {
+     "text": "Vaccines cure an infection you already have.",
+     "answer": false,
+     "explanation": "Vaccines prevent disease; they are not a cure."
+    },
+    {
+     "text": "Herd immunity makes a pathogen spread more easily.",
+     "answer": false,
+     "explanation": "If most people are immune, the pathogen spreads poorly, protecting the rest."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-033",
+   "chapter": "Microbes and health",
+   "stem": "About white blood cells:",
+   "statements": [
+    {
+     "text": "Phagocytes engulf and digest pathogens.",
+     "answer": true,
+     "explanation": "They surround and break down microbes."
+    },
+    {
+     "text": "White blood cells carry oxygen around the body.",
+     "answer": false,
+     "explanation": "Red blood cells carry oxygen."
+    },
+    {
+     "text": "Lymphocytes make antibodies.",
+     "answer": true,
+     "explanation": "Antibodies tag pathogens for destruction."
+    },
+    {
+     "text": "Antibodies are specific to one antigen shape.",
+     "answer": true,
+     "explanation": "Each antibody fits a particular antigen."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-034",
+   "chapter": "Microbes and health",
+   "stem": "Antibiotic resistance spreads because:",
+   "statements": [
+    {
+     "text": "Antibiotics cause every bacterium to mutate on purpose.",
+     "answer": false,
+     "explanation": "Mutations are random; antibiotics select the resistant ones."
+    },
+    {
+     "text": "Resistant bacteria survive treatment and reproduce.",
+     "answer": true,
+     "explanation": "Selection favours resistant strains."
+    },
+    {
+     "text": "Resistance genes can pass between bacteria.",
+     "answer": true,
+     "explanation": "Plasmids can transfer resistance genes."
+    },
+    {
+     "text": "Finishing a prescribed course helps reduce resistance.",
+     "answer": true,
+     "explanation": "Stopping early can leave the toughest bacteria alive."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-035",
+   "chapter": "Microbes and health",
+   "stem": "About malaria:",
+   "statements": [
+    {
+     "text": "Malaria is caused by a protist parasite.",
+     "answer": true,
+     "explanation": "Plasmodium species cause malaria."
+    },
+    {
+     "text": "It is spread by the bite of male Anopheles mosquitoes.",
+     "answer": false,
+     "explanation": "Only female Anopheles mosquitoes bite and spread malaria."
+    },
+    {
+     "text": "Mosquito nets work mainly by poisoning mosquitoes on contact.",
+     "answer": false,
+     "explanation": "Nets work as a barrier that prevents bites while you sleep."
+    },
+    {
+     "text": "Malaria spreads directly by coughing.",
+     "answer": false,
+     "explanation": "It needs the mosquito vector."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  },
+  {
+   "id": "bdbo-036",
+   "chapter": "Microbes and health",
+   "stem": "Aseptic technique in a school lab includes:",
+   "statements": [
+    {
+     "text": "Incubating cultures at very high temperatures to grow pathogens fast.",
+     "answer": false,
+     "explanation": "School cultures are kept at lower temperatures for safety."
+    },
+    {
+     "text": "Sterilising equipment before use.",
+     "answer": true,
+     "explanation": "That kills unwanted microbes."
+    },
+    {
+     "text": "Keeping lids on agar plates as much as possible.",
+     "answer": true,
+     "explanation": "It reduces contamination from the air."
+    },
+    {
+     "text": "Washing hands after handling cultures.",
+     "answer": true,
+     "explanation": "Basic hygiene reduces infection risk."
+    }
+   ],
+   "source": "Original item written for this project (not a past paper)"
+  }
+ ]
+}
