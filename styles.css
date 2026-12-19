@@ -1,0 +1,14 @@
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;padding:1rem;line-height:1.5;max-width:44rem;margin-inline:auto}
+h1{font-size:1.5rem} h2{font-size:1.15rem;margin-top:1.5rem}
+button{font:inherit;padding:.55rem 1rem;margin:.25rem .25rem .25rem 0;border:1px solid #888;border-radius:.5rem;background:transparent;cursor:pointer}
+button.primary{font-weight:700}
+button.chosen{outline:3px solid currentColor;font-weight:700}
+button:disabled{opacity:.4;cursor:default}
+.chapters{display:flex;flex-wrap:wrap}
+.statement{border:1px solid #8884;border-radius:.5rem;padding:.5rem .75rem;margin:.5rem 0}
+.meta,.source,footer{opacity:.75;font-size:.9rem}
+.score-note{border-left:4px solid currentColor;padding-left:.75rem}
+.review{border-top:1px solid #8884;padding:.5rem 0}
+.ok small,.wrong small{opacity:.85}
